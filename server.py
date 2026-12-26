@@ -5,7 +5,9 @@ from telethon import TelegramClient
 
 API_ID = int(os.environ.get("TG_API_ID", "37974396"))
 API_HASH = os.environ.get("TG_API_HASH", "8b78a21ea348ae8b1da56aad4f799ab2")
-BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "7710297763:AAHxtTBDZoFxvzwZtI2u0IfqLql1n2qwuJ4")
+BOT_TOKEN = os.environ.get(
+    "TG_BOT_TOKEN", "7710297763:AAHxtTBDZoFxvzwZtI2u0IfqLql1n2qwuJ4"
+)
 CHAT = os.environ.get("TG_CHAT", "MovieTime1921").lstrip("@")
 MSG_ID = int(os.environ.get("TG_MSG_ID", "11"))
 CHUNK_SIZE = 512 * 1024
@@ -118,7 +120,6 @@ app.on_startup.append(on_startup)
 app.on_cleanup.append(on_cleanup)
 app.router.add_get("/", handle_health)
 app.router.add_route("OPTIONS", "/stream", handle_options)
-app.router.add_route("HEAD", "/stream", handle_stream)
 app.router.add_get("/stream", handle_stream)
 
 if __name__ == "__main__":
