@@ -9,7 +9,7 @@ BOT_TOKEN = os.environ.get(
     "TG_BOT_TOKEN", "7710297763:AAHxtTBDZoFxvzwZtI2u0IfqLql1n2qwuJ4"
 )
 CHAT = os.environ.get("TG_CHAT", "MovieTime1921").lstrip("@")
-MSG_ID = int(os.environ.get("TG_MSG_ID", "1"))
+MSG_ID = int(os.environ.get("TG_MSG_ID", "18"))
 CHUNK_SIZE = 512 * 1024
 
 client = TelegramClient("bot_session", API_ID, API_HASH)
